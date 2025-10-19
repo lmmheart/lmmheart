@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/metricsdb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: metrics
+    password: metrics
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+
+logging:
+  level:
+    org.springframework: info
+
+app:
+  generator:
+    enabled: true
+  sse:
+    heartbeat-ms: 15000
