@@ -39,6 +39,11 @@ const router = createRouter({
       // component: () => import("@/views/ShudanView.vue")
       component: () => import("@/views/GameView.vue")
     },
+    {
+      path: '/realtime',
+      name: 'realtime',
+      component: () => import("@/views/RealTimeDataView.vue")
+    },
   ]
 })
 
